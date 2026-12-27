@@ -25,6 +25,6 @@ About five years of work on trading strategies, the last three on rule-based met
 My trading system for gold runs on a **demo** account. Its rules and settings are private, so the public repositories hold clean,
 separate code. I am happy to explain more in an interview.
 
-**Tools:** Python · C++ · MQL5 · statistics · tick data · fault testing · AI-assisted development with independent checks
+**Tools:** Python · C++ · MQL5 · statistics · tick data · fault testing
 
 📍 Muscat, Oman · [LinkedIn](https://www.linkedin.com/in/mehran-hashemi-algo) · hashemimehran67@gmail.com
