@@ -3,6 +3,8 @@
 **Quantitative research and trading systems for gold.** I test trading ideas until they break, and I build software that keeps working
 when the broker does not.
 
+About five years of work on trading strategies, the last three on rule-based methods of my own. Documented research since October 2026.
+
 ### Start here
 
 | Question | Repository | What you will see |
