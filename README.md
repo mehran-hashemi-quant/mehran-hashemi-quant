@@ -7,11 +7,28 @@ Working on trading strategies since 2017, and on rule-based methods of my own si
 
 ### Start here
 
-| Question | Repository | What you will see |
-|---|---|---|
-| Is a good backtest real, or just the luckiest of many tries? | [**backtest-luck-test**](https://github.com/mehran-hashemi-quant/backtest-luck-test) | Statistics in Python. With no edge, the best of 200 ideas looks real 99.8% of the time. The corrected test is fooled 3.8% of the time |
-| What if you send an order and get no answer? | [**lost-reply-lab**](https://github.com/mehran-hashemi-quant/lost-reply-lab) | Fault-tolerant execution. 20,000 orders on a broker that breaks on purpose: a simple client overfills 2,346 of them, the safe one none |
-| What did 72 studies on gold show? | [**gold-research-notes**](https://github.com/mehran-hashemi-quant/gold-research-notes) | What I tested, what I rejected and why, with one study you can run on public data |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/mehran-hashemi-quant/backtest-luck-test"><img src="1_backtest-luck-test.jpg" alt="backtest-luck-test"></a>
+<br><b>Is a good backtest real, or just the luckiest of many tries?</b><br>With no edge, the best of 200 ideas looks real 99.8% of the time. The corrected test is fooled 3.8% of the time.<br><a href="https://github.com/mehran-hashemi-quant/backtest-luck-test">backtest-luck-test</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/mehran-hashemi-quant/lost-reply-lab"><img src="2_lost-reply-lab.jpg" alt="lost-reply-lab"></a>
+<br><b>You send an order and get no answer. Now what?</b><br>20,000 orders on a broker that breaks on purpose: a simple client overfills 2,346 of them, the safe one none.<br><a href="https://github.com/mehran-hashemi-quant/lost-reply-lab">lost-reply-lab</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/mehran-hashemi-quant/gold-research-notes"><img src="3_gold-research-notes.jpg" alt="gold-research-notes"></a>
+<br><b>What did 72 studies on gold show?</b><br>What I tested, what I rejected and why, with one study you can run on public data.<br><a href="https://github.com/mehran-hashemi-quant/gold-research-notes">gold-research-notes</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/mehran-hashemi-quant/exec-monitor"><img src="4_exec-monitor.jpg" alt="exec-monitor"></a>
+<br><b>Your program says &quot;filled&quot;. What did the broker really do?</b><br>A guided tour of my read-only MetaTrader 5 panel: how it checks every order, how it was tested, and its limits.<br><a href="https://github.com/mehran-hashemi-quant/exec-monitor">exec-monitor</a>
+</td>
+</tr>
+</table>
 
 ### The work behind it
 
