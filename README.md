@@ -9,6 +9,12 @@ Working on trading strategies since 2017, and on rule-based methods of my own si
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/mehran-hashemi-quant/gold-order-flow"><img src="5_gold-order-flow.jpg" alt="gold-order-flow"></a>
+<br><b>Who moved the price of gold, buyers or sellers?</b><br>99,143,519 real trades, every one checked. Footprint, delta and volume at price, eight popular order-flow ideas put to the test, and the two candidates still standing out of 10,080 strategies.<br><a href="https://github.com/mehran-hashemi-quant/gold-order-flow">gold-order-flow</a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/mehran-hashemi-quant/backtest-luck-test"><img src="1_backtest-luck-test.jpg" alt="backtest-luck-test"></a>
 <br><b>Is a good backtest real, or just the luckiest of many tries?</b><br>With no edge, the best of 200 ideas looks real 99.8% of the time. The corrected test is fooled 3.8% of the time.<br><a href="https://github.com/mehran-hashemi-quant/backtest-luck-test">backtest-luck-test</a>
