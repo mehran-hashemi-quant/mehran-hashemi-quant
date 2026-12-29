@@ -10,6 +10,12 @@ Working on trading strategies since 2017, and on rule-based methods of my own si
 <table>
 <tr>
 <td colspan="2" valign="top">
+<a href="https://github.com/mehran-hashemi-quant/aurum12"><img src="6_aurum12.jpg" alt="AURUM12"></a>
+<br><b>AURUM12: twelve engines, one trading system for gold.</b><br>98 of 98 demo entries found in the backtest. 1,287 broker replies hidden in simulation, 0 duplicate orders. More than 27 million simulated runs behind it. Architecture, failure tests, stability and every demo trade.<br><a href="https://github.com/mehran-hashemi-quant/aurum12">aurum12</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 <a href="https://github.com/mehran-hashemi-quant/gold-order-flow"><img src="5_gold-order-flow.jpg" alt="gold-order-flow"></a>
 <br><b>Who moved the price of gold, buyers or sellers?</b><br>99,143,519 real trades, every one checked. Footprint, delta and volume at price, eight popular order-flow ideas put to the test, and the two candidates still standing out of 10,080 strategies.<br><a href="https://github.com/mehran-hashemi-quant/gold-order-flow">gold-order-flow</a>
 </td>
@@ -45,8 +51,8 @@ Working on trading strategies since 2017, and on rule-based methods of my own si
 | Simulator | C++ engine, 340 of 340 deals matched with MetaTrader 5 on ten weeks of ticks |
 | Execution | 98 of 98 demo entries found in the backtest. 1,287 lost replies in a simulated run, 0 duplicate orders |
 
-My trading system for gold runs on a **demo** account. Its rules and settings are private, so the public repositories hold clean,
-separate code. I am happy to explain more in an interview.
+[AURUM12](https://github.com/mehran-hashemi-quant/aurum12) runs on a **demo** account. Its rules and settings are private. The other repositories
+hold clean, separate code. I am happy to explain more in an interview.
 
 **Tools:** Python · C++ · MQL5 · statistics · tick data · fault testing
 
