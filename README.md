@@ -15,15 +15,13 @@ Working on trading strategies since 2017, and on rule-based methods of my own si
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/mehran-hashemi-quant/broker-blind-spot"><img src="7_broker-blind-spot.jpg" alt="broker-blind-spot"></a>
 <br><b>Gold jumps. Who really moves the client book?</b><br>20 gold shocks, 93.8 million trade records, a plan locked before the data. The typical shock changed the book by 3.8%. In the most extreme hour, one account out of 1,015 made 92% of the change. Python and SQL.<br><a href="https://github.com/mehran-hashemi-quant/broker-blind-spot">broker-blind-spot</a>
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/mehran-hashemi-quant/gold-order-flow"><img src="5_gold-order-flow.jpg" alt="gold-order-flow"></a>
-<br><b>Who moved the price of gold, buyers or sellers?</b><br>99,143,519 real trades, every one checked. Footprint, delta and volume at price, eight popular order-flow ideas put to the test, and the two candidates still standing out of 10,080 strategies.<br><a href="https://github.com/mehran-hashemi-quant/gold-order-flow">gold-order-flow</a>
+<br><b>Who moved the price of gold, buyers or sellers?</b><br>99,143,519 real trades, every one checked. Eight popular order-flow ideas put to the test, and the two candidates still standing out of 10,080 strategies.<br><a href="https://github.com/mehran-hashemi-quant/gold-order-flow">gold-order-flow</a>
 </td>
 </tr>
 <tr>
