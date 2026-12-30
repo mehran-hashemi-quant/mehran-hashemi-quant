@@ -16,6 +16,12 @@ Working on trading strategies since 2017, and on rule-based methods of my own si
 </tr>
 <tr>
 <td colspan="2" valign="top">
+<a href="https://github.com/mehran-hashemi-quant/broker-blind-spot"><img src="7_broker-blind-spot.jpg" alt="broker-blind-spot"></a>
+<br><b>Gold jumps. Who really moves the client book?</b><br>20 gold shocks, 93.8 million trade records, a plan locked before the data. The typical shock changed the book by 3.8%. In the most extreme hour, one account out of 1,015 made 92% of the change. Python and SQL.<br><a href="https://github.com/mehran-hashemi-quant/broker-blind-spot">broker-blind-spot</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 <a href="https://github.com/mehran-hashemi-quant/gold-order-flow"><img src="5_gold-order-flow.jpg" alt="gold-order-flow"></a>
 <br><b>Who moved the price of gold, buyers or sellers?</b><br>99,143,519 real trades, every one checked. Footprint, delta and volume at price, eight popular order-flow ideas put to the test, and the two candidates still standing out of 10,080 strategies.<br><a href="https://github.com/mehran-hashemi-quant/gold-order-flow">gold-order-flow</a>
 </td>
@@ -49,11 +55,12 @@ Working on trading strategies since 2017, and on rule-based methods of my own si
 | Data | 99.1 million exchange trades and 37.5 million broker quotes, each file checked |
 | Search | 14,000+ engine versions: only 3 were profitable in both halves of the data. In a separate study, 15,660 hypotheses: none accepted |
 | Simulator | C++ engine, 340 of 340 deals matched with MetaTrader 5 on ten weeks of ticks |
+| Client risk | 20 gold shocks on 93.8 million public trade records, calculated twice: Python and SQL, 40 of 40 hours equal |
 | Execution | 98 of 98 demo entries found in the backtest. 1,287 lost replies in a simulated run, 0 duplicate orders |
 
 [AURUM12](https://github.com/mehran-hashemi-quant/aurum12) runs on a **demo** account. Its rules and settings are private. The other repositories
 hold clean, separate code. I am happy to explain more in an interview.
 
-**Tools:** Python · C++ · MQL5 · statistics · tick data · fault testing
+**Tools:** Python · SQL · C++ · MQL5 · statistics · tick data · fault testing
 
 📍 Muscat, Oman · [LinkedIn](https://www.linkedin.com/in/mehran-hashemi-algo) · hashemimehran67@gmail.com
